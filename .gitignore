@@ -1,0 +1,11 @@
+# Login session, cookies and secrets — never commit
+chrome-profile/
+session/
+.env
+# Older raw output and private notes (not part of the tutor pack)
+scraped/
+private/
+# Logs and Python cache
+*.log
+*.err
+__pycache__/
