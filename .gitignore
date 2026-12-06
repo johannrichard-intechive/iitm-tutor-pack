@@ -9,3 +9,5 @@ private/
 *.log
 *.err
 __pycache__/
+# Scraper failure screenshots and HTML
+debug/

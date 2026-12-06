@@ -1,0 +1,602 @@
+{
+ "001|Course Introduction|About the course": {
+  "week": "Course Introduction",
+  "title": "About the course",
+  "kind": "Lesson",
+  "id": "2",
+  "status": "saved: lesson + transcript",
+  "path": "general/Course_Introduction/lessons"
+ },
+ "002|Course Introduction|Grading Policy": {
+  "week": "Course Introduction",
+  "title": "Grading Policy",
+  "kind": "Lesson",
+  "id": "3",
+  "status": "saved: lesson + transcript",
+  "path": "general/Course_Introduction/lessons"
+ },
+ "003|Disciplinary & Non Academic Conduct|IITM BS - Non academic misconduct Cyberbullying": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Non academic misconduct Cyberbullying",
+  "kind": "Video",
+  "id": "5",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "004|Disciplinary & Non Academic Conduct|IITM BS - Support services for Learners": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Support services for Learners",
+  "kind": "Video",
+  "id": "6",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "005|Disciplinary & Non Academic Conduct|IITM BS - Houses, groups": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Houses, groups",
+  "kind": "Video",
+  "id": "7",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "006|Disciplinary & Non Academic Conduct|IITM BS - Web etiquette": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Web etiquette",
+  "kind": "Video",
+  "id": "8",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "007|Disciplinary & Non Academic Conduct|IITM BS - Non academic malpractice": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Non academic malpractice",
+  "kind": "Video",
+  "id": "9",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "008|Disciplinary & Non Academic Conduct|IITM BS - Non academic misconduct": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Non academic misconduct",
+  "kind": "Video",
+  "id": "10",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "009|Disciplinary & Non Academic Conduct|IITM BS - Academic malpractices committed and Punishments": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Academic malpractices committed and Punishments",
+  "kind": "Video",
+  "id": "11",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "010|Disciplinary & Non Academic Conduct|IITM BS - Non academic misconduct Sexual harassment": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Non academic misconduct Sexual harassment",
+  "kind": "Video",
+  "id": "12",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "011|Malpractice Rules|Punishment for malpractice": {
+  "week": "Malpractice Rules",
+  "title": "Punishment for malpractice",
+  "kind": "Lesson",
+  "id": "14",
+  "status": "saved: lesson + transcript",
+  "path": "general/Malpractice_Rules/lessons"
+ },
+ "013|Week 1|L1.1 Economics Introduction": {
+  "week": "Week 1",
+  "title": "L1.1 Economics Introduction",
+  "kind": "Video",
+  "id": "18",
+  "status": "saved: lesson + video link",
+  "path": "week_01/lessons"
+ },
+ "014|Week 1|L1.2 Economics": {
+  "week": "Week 1",
+  "title": "L1.2 Economics",
+  "kind": "Video",
+  "id": "19",
+  "status": "saved: lesson + video link",
+  "path": "week_01/lessons"
+ },
+ "015|Week 1|Week 1 Live Session": {
+  "week": "Week 1",
+  "title": "Week 1 Live Session",
+  "kind": "Lesson",
+  "id": "20",
+  "status": "saved: lesson",
+  "path": "week_01/lessons"
+ },
+ "016|Week 1|Week 1 - Graded Assignement 1": {
+  "week": "Week 1",
+  "title": "Week 1 - Graded Assignement 1",
+  "kind": "Assignment",
+  "id": "21",
+  "status": "saved: 8 questions, with answer key",
+  "path": "week_01/worksheets"
+ },
+ "017|Week 2|L2.1 Overview": {
+  "week": "Week 2",
+  "title": "L2.1 Overview",
+  "kind": "Video",
+  "id": "23",
+  "status": "saved: lesson + video link",
+  "path": "week_02/lessons"
+ },
+ "018|Week 2|L2.2 Basics of Demand and Supply": {
+  "week": "Week 2",
+  "title": "L2.2 Basics of Demand and Supply",
+  "kind": "Video",
+  "id": "24",
+  "status": "saved: lesson + video link",
+  "path": "week_02/lessons"
+ },
+ "019|Week 2|L2.3 Demand Curve and Supply Curve": {
+  "week": "Week 2",
+  "title": "L2.3 Demand Curve and Supply Curve",
+  "kind": "Video",
+  "id": "25",
+  "status": "saved: lesson + video link",
+  "path": "week_02/lessons"
+ },
+ "020|Week 2|L2.4 Demand Elasticity": {
+  "week": "Week 2",
+  "title": "L2.4 Demand Elasticity",
+  "kind": "Video",
+  "id": "26",
+  "status": "saved: lesson + video link",
+  "path": "week_02/lessons"
+ },
+ "021|Week 2|L2.5 Supply Elasticity": {
+  "week": "Week 2",
+  "title": "L2.5 Supply Elasticity",
+  "kind": "Video",
+  "id": "27",
+  "status": "saved: lesson + video link",
+  "path": "week_02/lessons"
+ },
+ "022|Week 2|Week 2 Live Session": {
+  "week": "Week 2",
+  "title": "Week 2 Live Session",
+  "kind": "Lesson",
+  "id": "28",
+  "status": "saved: lesson",
+  "path": "week_02/lessons"
+ },
+ "023|Week 2|Week 2 - Graded Assignement 2": {
+  "week": "Week 2",
+  "title": "Week 2 - Graded Assignement 2",
+  "kind": "Assignment",
+  "id": "29",
+  "status": "saved: 10 questions, with answer key",
+  "path": "week_02/worksheets"
+ },
+ "024|Week 3|L3.1 Understanding Business Basics": {
+  "week": "Week 3",
+  "title": "L3.1 Understanding Business Basics",
+  "kind": "Video",
+  "id": "31",
+  "status": "saved: lesson + video link",
+  "path": "week_03/lessons"
+ },
+ "025|Week 3|L3.2 B2C Vs B2B Differences": {
+  "week": "Week 3",
+  "title": "L3.2 B2C Vs B2B Differences",
+  "kind": "Video",
+  "id": "32",
+  "status": "saved: lesson + video link",
+  "path": "week_03/lessons"
+ },
+ "026|Week 3|L3.3 Introduction to Services": {
+  "week": "Week 3",
+  "title": "L3.3 Introduction to Services",
+  "kind": "Video",
+  "id": "33",
+  "status": "saved: lesson + video link",
+  "path": "week_03/lessons"
+ },
+ "027|Week 3|L3.4 Organization Buying Behavior": {
+  "week": "Week 3",
+  "title": "L3.4 Organization Buying Behavior",
+  "kind": "Video",
+  "id": "34",
+  "status": "saved: lesson + video link",
+  "path": "week_03/lessons"
+ },
+ "028|Week 3|L3.5 B2B buying situations": {
+  "week": "Week 3",
+  "title": "L3.5 B2B buying situations",
+  "kind": "Video",
+  "id": "35",
+  "status": "saved: lesson + video link",
+  "path": "week_03/lessons"
+ },
+ "029|Week 3|L3.6 Decision Making Unit (DMU)": {
+  "week": "Week 3",
+  "title": "L3.6 Decision Making Unit (DMU)",
+  "kind": "Video",
+  "id": "36",
+  "status": "saved: lesson + video link",
+  "path": "week_03/lessons"
+ },
+ "030|Week 3|L3.7 Sales Techniques": {
+  "week": "Week 3",
+  "title": "L3.7 Sales Techniques",
+  "kind": "Video",
+  "id": "37",
+  "status": "saved: lesson + video link",
+  "path": "week_03/lessons"
+ },
+ "031|Week 3|Week 3 - Graded Assignment 3": {
+  "week": "Week 3",
+  "title": "Week 3 - Graded Assignment 3",
+  "kind": "Assignment",
+  "id": "38",
+  "status": "saved: 13 questions, with answer key",
+  "path": "week_03/worksheets"
+ },
+ "032|Week 4|Week 4 Live Session": {
+  "week": "Week 4",
+  "title": "Week 4 Live Session",
+  "kind": "Lesson",
+  "id": "40",
+  "status": "saved: lesson",
+  "path": "week_04/lessons"
+ },
+ "033|Week 4|Live Session Feedback": {
+  "week": "Week 4",
+  "title": "Live Session Feedback",
+  "kind": "Lesson",
+  "id": "41",
+  "status": "saved: lesson",
+  "path": "week_04/lessons"
+ },
+ "034|Week 4|Week 4 - Graded Assignment 4": {
+  "week": "Week 4",
+  "title": "Week 4 - Graded Assignment 4",
+  "kind": "Assignment",
+  "id": "42",
+  "status": "saved: 15 questions, with answer key",
+  "path": "week_04/worksheets"
+ },
+ "035|Week 5|L5.1 Introduction to the Finance and Accounts Module": {
+  "week": "Week 5",
+  "title": "L5.1 Introduction to the Finance and Accounts Module",
+  "kind": "Video",
+  "id": "44",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "036|Week 5|L5.2 Overview of the Accounting Function": {
+  "week": "Week 5",
+  "title": "L5.2 Overview of the Accounting Function",
+  "kind": "Video",
+  "id": "45",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "037|Week 5|L5.3 Basic concepts in Accounting": {
+  "week": "Week 5",
+  "title": "L5.3 Basic concepts in Accounting",
+  "kind": "Video",
+  "id": "46",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "038|Week 5|L5.4 Asset side of the Balance Sheet": {
+  "week": "Week 5",
+  "title": "L5.4 Asset side of the Balance Sheet",
+  "kind": "Video",
+  "id": "47",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "039|Week 5|L5.5 Liability side of the Balance Sheet": {
+  "week": "Week 5",
+  "title": "L5.5 Liability side of the Balance Sheet",
+  "kind": "Video",
+  "id": "48",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "040|Week 5|L5.6 Capital and The Accounting Equation": {
+  "week": "Week 5",
+  "title": "L5.6 Capital and The Accounting Equation",
+  "kind": "Video",
+  "id": "49",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "041|Week 5|L5.7 Why is Accounting important for Data Analysts?": {
+  "week": "Week 5",
+  "title": "L5.7 Why is Accounting important for Data Analysts?",
+  "kind": "Video",
+  "id": "50",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "042|Week 5|L5.8 Understanding the Income Statement": {
+  "week": "Week 5",
+  "title": "L5.8 Understanding the Income Statement",
+  "kind": "Video",
+  "id": "51",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "043|Week 5|L5.9 Advanced Timing Concepts and Dividends": {
+  "week": "Week 5",
+  "title": "L5.9 Advanced Timing Concepts and Dividends",
+  "kind": "Video",
+  "id": "52",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "044|Week 5|L5.10 Case Study on Balance Sheet and Income Statement": {
+  "week": "Week 5",
+  "title": "L5.10 Case Study on Balance Sheet and Income Statement",
+  "kind": "Video",
+  "id": "53",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "045|Week 5|Week 5 - Graded Assignment 5": {
+  "week": "Week 5",
+  "title": "Week 5 - Graded Assignment 5",
+  "kind": "Assignment",
+  "id": "54",
+  "status": "saved: 12 questions, with answer key",
+  "path": "week_05/worksheets"
+ },
+ "046|Week 6|L6.1 Overview of Financial Statements": {
+  "week": "Week 6",
+  "title": "L6.1 Overview of Financial Statements",
+  "kind": "Video",
+  "id": "56",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "047|Week 6|L6.2 Type of Accounts": {
+  "week": "Week 6",
+  "title": "L6.2 Type of Accounts",
+  "kind": "Video",
+  "id": "57",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "048|Week 6|L6.3 How to record business transactions?": {
+  "week": "Week 6",
+  "title": "L6.3 How to record business transactions?",
+  "kind": "Video",
+  "id": "58",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "049|Week 6|L6.4 Classification of Accounts: Balance Sheet": {
+  "week": "Week 6",
+  "title": "L6.4 Classification of Accounts: Balance Sheet",
+  "kind": "Video",
+  "id": "59",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "050|Week 6|L6.5 Valuation of Inventory: Different Methods": {
+  "week": "Week 6",
+  "title": "L6.5 Valuation of Inventory: Different Methods",
+  "kind": "Video",
+  "id": "60",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "051|Week 6|L6.6 Computation of Depreciation: Different Methods": {
+  "week": "Week 6",
+  "title": "L6.6 Computation of Depreciation: Different Methods",
+  "kind": "Video",
+  "id": "61",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "052|Week 6|L6.7 Financial Statements": {
+  "week": "Week 6",
+  "title": "L6.7 Financial Statements",
+  "kind": "Video",
+  "id": "62",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "053|Week 6|L6.8 Income Statement, Balance Sheet, and Cash Flow Statement": {
+  "week": "Week 6",
+  "title": "L6.8 Income Statement, Balance Sheet, and Cash Flow Statement",
+  "kind": "Video",
+  "id": "63",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "054|Week 6|L6.9 Impact of Business Transactions on Financial Statements": {
+  "week": "Week 6",
+  "title": "L6.9 Impact of Business Transactions on Financial Statements",
+  "kind": "Video",
+  "id": "64",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "055|Week 6|Week 6 - Graded Assignment 6": {
+  "week": "Week 6",
+  "title": "Week 6 - Graded Assignment 6",
+  "kind": "Assignment",
+  "id": "65",
+  "status": "saved: 12 questions, with answer key",
+  "path": "week_06/worksheets"
+ },
+ "056|Week 7|L7.1 Overview on Financial Statement Analysis": {
+  "week": "Week 7",
+  "title": "L7.1 Overview on Financial Statement Analysis",
+  "kind": "Video",
+  "id": "67",
+  "status": "saved: lesson + video link",
+  "path": "week_07/lessons"
+ },
+ "057|Week 7|L7.2 Introduction to Financial Ratio Analysis": {
+  "week": "Week 7",
+  "title": "L7.2 Introduction to Financial Ratio Analysis",
+  "kind": "Video",
+  "id": "68",
+  "status": "saved: lesson + video link",
+  "path": "week_07/lessons"
+ },
+ "058|Week 7|L7.3 Liquidity and Solvency Ratios": {
+  "week": "Week 7",
+  "title": "L7.3 Liquidity and Solvency Ratios",
+  "kind": "Video",
+  "id": "69",
+  "status": "saved: lesson + video link",
+  "path": "week_07/lessons"
+ },
+ "059|Week 7|L7.4 Efficiency and Profitability Ratios": {
+  "week": "Week 7",
+  "title": "L7.4 Efficiency and Profitability Ratios",
+  "kind": "Video",
+  "id": "70",
+  "status": "saved: lesson + video link",
+  "path": "week_07/lessons"
+ },
+ "060|Week 7|L7.5 Market Valuation Ratios": {
+  "week": "Week 7",
+  "title": "L7.5 Market Valuation Ratios",
+  "kind": "Video",
+  "id": "71",
+  "status": "saved: lesson + video link",
+  "path": "week_07/lessons"
+ },
+ "061|Week 7|Week 7 - Graded Assignment 7": {
+  "week": "Week 7",
+  "title": "Week 7 - Graded Assignment 7",
+  "kind": "Assignment",
+  "id": "72",
+  "status": "saved: 12 questions, with answer key",
+  "path": "week_07/worksheets"
+ },
+ "062|Week 8|L8.1 Case Study on Financial Statement Analysis": {
+  "week": "Week 8",
+  "title": "L8.1 Case Study on Financial Statement Analysis",
+  "kind": "Video",
+  "id": "74",
+  "status": "saved: lesson + video link",
+  "path": "week_08/lessons"
+ },
+ "063|Week 8|Week 8 - Graded Assignment 8": {
+  "week": "Week 8",
+  "title": "Week 8 - Graded Assignment 8",
+  "kind": "Assignment",
+  "id": "75",
+  "status": "saved: 12 questions, with answer key",
+  "path": "week_08/worksheets"
+ },
+ "064|Week 9|L9.1 Overview on Management Accounting": {
+  "week": "Week 9",
+  "title": "L9.1 Overview on Management Accounting",
+  "kind": "Video",
+  "id": "77",
+  "status": "saved: lesson + video link",
+  "path": "week_09/lessons"
+ },
+ "065|Week 9|L9.2 Application of Management Accounting - I": {
+  "week": "Week 9",
+  "title": "L9.2 Application of Management Accounting - I",
+  "kind": "Video",
+  "id": "78",
+  "status": "saved: lesson + video link",
+  "path": "week_09/lessons"
+ },
+ "066|Week 9|L9.3 Application of Management Accounting - II": {
+  "week": "Week 9",
+  "title": "L9.3 Application of Management Accounting - II",
+  "kind": "Video",
+  "id": "79",
+  "status": "saved: lesson + video link",
+  "path": "week_09/lessons"
+ },
+ "067|Week 9|L9.4 Classification of Costs and Profits": {
+  "week": "Week 9",
+  "title": "L9.4 Classification of Costs and Profits",
+  "kind": "Video",
+  "id": "80",
+  "status": "saved: lesson + video link",
+  "path": "week_09/lessons"
+ },
+ "068|Week 9|Week 9 - Graded Assignment 9": {
+  "week": "Week 9",
+  "title": "Week 9 - Graded Assignment 9",
+  "kind": "Assignment",
+  "id": "81",
+  "status": "skipped: graded and still open (deadline Dec 06, 2026 11:59 PM IST)",
+  "path": "week_09/worksheets"
+ },
+ "069|Week 10|L10.1 Nego Traps": {
+  "week": "Week 10",
+  "title": "L10.1 Nego Traps",
+  "kind": "Video",
+  "id": "83",
+  "status": "saved: lesson + video link",
+  "path": "week_10/lessons"
+ },
+ "070|Week 10|L10.2 Dashboard Ownership & KPI Control Challenges": {
+  "week": "Week 10",
+  "title": "L10.2 Dashboard Ownership & KPI Control Challenges",
+  "kind": "Video",
+  "id": "84",
+  "status": "saved: lesson + video link",
+  "path": "week_10/lessons"
+ },
+ "071|Week 10|L10.3 Dashboard Ownership & KPI Control managing conflict": {
+  "week": "Week 10",
+  "title": "L10.3 Dashboard Ownership & KPI Control managing conflict",
+  "kind": "Video",
+  "id": "85",
+  "status": "saved: lesson + video link",
+  "path": "week_10/lessons"
+ },
+ "072|Week 10|L10.4 Data protection & trust conflicts": {
+  "week": "Week 10",
+  "title": "L10.4 Data protection & trust conflicts",
+  "kind": "Video",
+  "id": "86",
+  "status": "saved: lesson + video link",
+  "path": "week_10/lessons"
+ },
+ "073|Answer Key for Exam|Quiz 1 - Question paper and Anser key": {
+  "week": "Answer Key for Exam",
+  "title": "Quiz 1 - Question paper and Anser key",
+  "kind": "Lesson",
+  "id": "100",
+  "status": "saved: lesson",
+  "path": "general/Answer_Key_for_Exam/lessons"
+ },
+ "074|Answer Key for Exam|Quiz 1 - Feedback": {
+  "week": "Answer Key for Exam",
+  "title": "Quiz 1 - Feedback",
+  "kind": "Lesson",
+  "id": "101",
+  "status": "saved: lesson",
+  "path": "general/Answer_Key_for_Exam/lessons"
+ },
+ "075|Supplementry Content|Lecture Transcript": {
+  "week": "Supplementry Content",
+  "title": "Lecture Transcript",
+  "kind": "Lesson",
+  "id": "107",
+  "status": "saved: lesson",
+  "path": "general/Supplementry_Content/lessons"
+ },
+ "076|Supplementry Content|BDM - Notes": {
+  "week": "Supplementry Content",
+  "title": "BDM - Notes",
+  "kind": "Lesson",
+  "id": "108",
+  "status": "saved: lesson",
+  "path": "general/Supplementry_Content/lessons"
+ }
+}

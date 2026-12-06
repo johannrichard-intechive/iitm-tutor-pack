@@ -1,0 +1,1498 @@
+{
+ "001|Course Introduction|About the Course": {
+  "week": "Course Introduction",
+  "title": "About the Course",
+  "kind": "Lesson",
+  "id": "2",
+  "status": "saved: lesson + transcript",
+  "path": "general/Course_Introduction/lessons"
+ },
+ "002|Course Introduction|Grading policy": {
+  "week": "Course Introduction",
+  "title": "Grading policy",
+  "kind": "Lesson",
+  "id": "4",
+  "status": "saved: lesson + transcript",
+  "path": "general/Course_Introduction/lessons"
+ },
+ "003|Disciplinary & Non Academic Conduct|IITM BS - Paradox the flagship fest": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Paradox the flagship fest",
+  "kind": "Video",
+  "id": "6",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "004|Disciplinary & Non Academic Conduct|IITM BS - Support services for Learners": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Support services for Learners",
+  "kind": "Video",
+  "id": "7",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "005|Disciplinary & Non Academic Conduct|IITM BS - Web etiquette": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Web etiquette",
+  "kind": "Video",
+  "id": "8",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "006|Disciplinary & Non Academic Conduct|IITM BS - Houses, groups": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Houses, groups",
+  "kind": "Video",
+  "id": "9",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "007|Disciplinary & Non Academic Conduct|IITM BS - Academic malpractices committed and Punishments": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Academic malpractices committed and Punishments",
+  "kind": "Video",
+  "id": "10",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "008|Disciplinary & Non Academic Conduct|IITM BS - Non academic misconduct": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Non academic misconduct",
+  "kind": "Video",
+  "id": "11",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "009|Disciplinary & Non Academic Conduct|IITM BS - Non academic malpractice": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Non academic malpractice",
+  "kind": "Video",
+  "id": "12",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "010|Disciplinary & Non Academic Conduct|IITM BS - Non academic misconduct Cyberbullying": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Non academic misconduct Cyberbullying",
+  "kind": "Video",
+  "id": "13",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "011|Disciplinary & Non Academic Conduct|IITM BS - Non academic misconduct Sexual harassment": {
+  "week": "Disciplinary & Non Academic Conduct",
+  "title": "IITM BS - Non academic misconduct Sexual harassment",
+  "kind": "Video",
+  "id": "14",
+  "status": "saved: lesson + video link",
+  "path": "general/Disciplinary_Non_Academic_Conduct/lessons"
+ },
+ "012|Malpractice Rules|Punishment for malpractice: 170+students: U grade in all subjects AND 1 Term ban in course registration": {
+  "week": "Malpractice Rules",
+  "title": "Punishment for malpractice: 170+students: U grade in all subjects AND 1 Term ban in course registration",
+  "kind": "Lesson",
+  "id": "16",
+  "status": "saved: lesson + transcript",
+  "path": "general/Malpractice_Rules/lessons"
+ },
+ "014|Week 1|1.1 Introduction to Machine Learning": {
+  "week": "Week 1",
+  "title": "1.1 Introduction to Machine Learning",
+  "kind": "Video",
+  "id": "31",
+  "status": "saved: lesson + video link",
+  "path": "week_01/lessons"
+ },
+ "015|Week 1|AQ1.1: Activity Questions 1 - Not Graded": {
+  "week": "Week 1",
+  "title": "AQ1.1: Activity Questions 1 - Not Graded",
+  "kind": "Assignment",
+  "id": "32",
+  "status": "saved: 6 questions, no answer key yet",
+  "path": "week_01/worksheets"
+ },
+ "016|Week 1|1.2 Paradigms of Machine Learning": {
+  "week": "Week 1",
+  "title": "1.2 Paradigms of Machine Learning",
+  "kind": "Video",
+  "id": "33",
+  "status": "saved: lesson + video link",
+  "path": "week_01/lessons"
+ },
+ "017|Week 1|AQ1.2: Activity Questions 2 - Not Graded": {
+  "week": "Week 1",
+  "title": "AQ1.2: Activity Questions 2 - Not Graded",
+  "kind": "Assignment",
+  "id": "34",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_01/worksheets"
+ },
+ "018|Week 1|1.3 Representation Learning: Part 1": {
+  "week": "Week 1",
+  "title": "1.3 Representation Learning: Part 1",
+  "kind": "Video",
+  "id": "35",
+  "status": "saved: lesson + video link",
+  "path": "week_01/lessons"
+ },
+ "019|Week 1|AQ1.3: Activity Questions 3 - Not Graded": {
+  "week": "Week 1",
+  "title": "AQ1.3: Activity Questions 3 - Not Graded",
+  "kind": "Assignment",
+  "id": "36",
+  "status": "saved: 6 questions, no answer key yet",
+  "path": "week_01/worksheets"
+ },
+ "020|Week 1|1.4 Representation Learning: Part 2": {
+  "week": "Week 1",
+  "title": "1.4 Representation Learning: Part 2",
+  "kind": "Video",
+  "id": "37",
+  "status": "saved: lesson + video link",
+  "path": "week_01/lessons"
+ },
+ "021|Week 1|AQ1.4: Activity Questions 4 - Not Graded": {
+  "week": "Week 1",
+  "title": "AQ1.4: Activity Questions 4 - Not Graded",
+  "kind": "Assignment",
+  "id": "38",
+  "status": "saved: 6 questions, no answer key yet",
+  "path": "week_01/worksheets"
+ },
+ "022|Week 1|1.5 Representation Learning: Part 3": {
+  "week": "Week 1",
+  "title": "1.5 Representation Learning: Part 3",
+  "kind": "Video",
+  "id": "39",
+  "status": "saved: lesson + video link",
+  "path": "week_01/lessons"
+ },
+ "023|Week 1|AQ1.5: Activity Questions 5 - Not Graded": {
+  "week": "Week 1",
+  "title": "AQ1.5: Activity Questions 5 - Not Graded",
+  "kind": "Assignment",
+  "id": "40",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_01/worksheets"
+ },
+ "024|Week 1|1.6 Principal component analysis: Part 1": {
+  "week": "Week 1",
+  "title": "1.6 Principal component analysis: Part 1",
+  "kind": "Video",
+  "id": "41",
+  "status": "saved: lesson + video link",
+  "path": "week_01/lessons"
+ },
+ "025|Week 1|AQ1.6: Activity Questions 6 - Not Graded": {
+  "week": "Week 1",
+  "title": "AQ1.6: Activity Questions 6 - Not Graded",
+  "kind": "Assignment",
+  "id": "42",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_01/worksheets"
+ },
+ "026|Week 1|1.7 Principal component analysis: Part 2": {
+  "week": "Week 1",
+  "title": "1.7 Principal component analysis: Part 2",
+  "kind": "Video",
+  "id": "43",
+  "status": "saved: lesson + video link",
+  "path": "week_01/lessons"
+ },
+ "027|Week 1|AQ1.7: Activity Questions 7 - Not Graded": {
+  "week": "Week 1",
+  "title": "AQ1.7: Activity Questions 7 - Not Graded",
+  "kind": "Assignment",
+  "id": "44",
+  "status": "saved: 5 questions, no answer key yet",
+  "path": "week_01/worksheets"
+ },
+ "028|Week 1|Tutorial Session - Week 1": {
+  "week": "Week 1",
+  "title": "Tutorial Session - Week 1",
+  "kind": "Video",
+  "id": "45",
+  "status": "saved: lesson + video link",
+  "path": "week_01/lessons"
+ },
+ "029|Week 1|Practice assignment 1 - Not Graded": {
+  "week": "Week 1",
+  "title": "Practice assignment 1 - Not Graded",
+  "kind": "Assignment",
+  "id": "46",
+  "status": "saved: 13 questions, no answer key yet",
+  "path": "week_01/worksheets"
+ },
+ "030|Week 1|Week 1 - Graded Assignment 1": {
+  "week": "Week 1",
+  "title": "Week 1 - Graded Assignment 1",
+  "kind": "Assignment",
+  "id": "47",
+  "status": "saved: 11 questions, with answer key",
+  "path": "week_01/worksheets"
+ },
+ "031|Week 1|Week 1 - Programming Assignment 1": {
+  "week": "Week 1",
+  "title": "Week 1 - Programming Assignment 1",
+  "kind": "Assignment",
+  "id": "48",
+  "status": "saved: 9 questions, with answer key",
+  "path": "week_01/worksheets"
+ },
+ "032|Week 2|2.1 Issues with PCA": {
+  "week": "Week 2",
+  "title": "2.1 Issues with PCA",
+  "kind": "Video",
+  "id": "50",
+  "status": "saved: lesson + video link",
+  "path": "week_02/lessons"
+ },
+ "033|Week 2|AQ2.1: Activity Questions 1 - Not Graded": {
+  "week": "Week 2",
+  "title": "AQ2.1: Activity Questions 1 - Not Graded",
+  "kind": "Assignment",
+  "id": "51",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_02/worksheets"
+ },
+ "034|Week 2|2.2 Time-complexity issue with PCA": {
+  "week": "Week 2",
+  "title": "2.2 Time-complexity issue with PCA",
+  "kind": "Video",
+  "id": "52",
+  "status": "saved: lesson + video link",
+  "path": "week_02/lessons"
+ },
+ "035|Week 2|AQ2.2: Activity Questions 2 - Not Graded": {
+  "week": "Week 2",
+  "title": "AQ2.2: Activity Questions 2 - Not Graded",
+  "kind": "Assignment",
+  "id": "53",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_02/worksheets"
+ },
+ "036|Week 2|2.3 Feature Transformation": {
+  "week": "Week 2",
+  "title": "2.3 Feature Transformation",
+  "kind": "Video",
+  "id": "54",
+  "status": "saved: lesson + video link",
+  "path": "week_02/lessons"
+ },
+ "037|Week 2|AQ2.3: Activity Questions 3 - Not Graded": {
+  "week": "Week 2",
+  "title": "AQ2.3: Activity Questions 3 - Not Graded",
+  "kind": "Assignment",
+  "id": "55",
+  "status": "saved: 5 questions, no answer key yet",
+  "path": "week_02/worksheets"
+ },
+ "038|Week 2|2.4 Kernel Functions": {
+  "week": "Week 2",
+  "title": "2.4 Kernel Functions",
+  "kind": "Video",
+  "id": "56",
+  "status": "saved: lesson + video link",
+  "path": "week_02/lessons"
+ },
+ "039|Week 2|AQ2.4: Activity Questions 4 - Not Graded": {
+  "week": "Week 2",
+  "title": "AQ2.4: Activity Questions 4 - Not Graded",
+  "kind": "Assignment",
+  "id": "57",
+  "status": "saved: 7 questions, no answer key yet",
+  "path": "week_02/worksheets"
+ },
+ "040|Week 2|2.5 Kernel PCA": {
+  "week": "Week 2",
+  "title": "2.5 Kernel PCA",
+  "kind": "Video",
+  "id": "58",
+  "status": "saved: lesson + video link",
+  "path": "week_02/lessons"
+ },
+ "041|Week 2|AQ2.5: Activity Questions 5 - Not Graded": {
+  "week": "Week 2",
+  "title": "AQ2.5: Activity Questions 5 - Not Graded",
+  "kind": "Assignment",
+  "id": "59",
+  "status": "saved: 5 questions, no answer key yet",
+  "path": "week_02/worksheets"
+ },
+ "042|Week 2|Tutorial Session - Week 2": {
+  "week": "Week 2",
+  "title": "Tutorial Session - Week 2",
+  "kind": "Video",
+  "id": "60",
+  "status": "saved: lesson + video link",
+  "path": "week_02/lessons"
+ },
+ "043|Week 2|Practice assignment 2 - Not Graded": {
+  "week": "Week 2",
+  "title": "Practice assignment 2 - Not Graded",
+  "kind": "Assignment",
+  "id": "61",
+  "status": "saved: 10 questions, no answer key yet",
+  "path": "week_02/worksheets"
+ },
+ "044|Week 2|Week 2 - Graded Assignment 2": {
+  "week": "Week 2",
+  "title": "Week 2 - Graded Assignment 2",
+  "kind": "Assignment",
+  "id": "62",
+  "status": "saved: 10 questions, with answer key",
+  "path": "week_02/worksheets"
+ },
+ "045|Week 2|Week 2 - Programming Assignment 2": {
+  "week": "Week 2",
+  "title": "Week 2 - Programming Assignment 2",
+  "kind": "Assignment",
+  "id": "63",
+  "status": "saved: 7 questions, with answer key",
+  "path": "week_02/worksheets"
+ },
+ "046|Week 3|3.1 Introduction to Clustering": {
+  "week": "Week 3",
+  "title": "3.1 Introduction to Clustering",
+  "kind": "Video",
+  "id": "65",
+  "status": "saved: lesson + video link",
+  "path": "week_03/lessons"
+ },
+ "047|Week 3|AQ3.1: Activity Questions 1 - Not Graded": {
+  "week": "Week 3",
+  "title": "AQ3.1: Activity Questions 1 - Not Graded",
+  "kind": "Assignment",
+  "id": "66",
+  "status": "saved: 4 questions, with answer key",
+  "path": "week_03/worksheets"
+ },
+ "048|Week 3|3.2 K-means Clustering (Lloyd's algorithm)": {
+  "week": "Week 3",
+  "title": "3.2 K-means Clustering (Lloyd's algorithm)",
+  "kind": "Video",
+  "id": "67",
+  "status": "saved: lesson + video link",
+  "path": "week_03/lessons"
+ },
+ "049|Week 3|AQ3.2: Activity Questions 2 - Not Graded": {
+  "week": "Week 3",
+  "title": "AQ3.2: Activity Questions 2 - Not Graded",
+  "kind": "Assignment",
+  "id": "68",
+  "status": "saved: 4 questions, with answer key",
+  "path": "week_03/worksheets"
+ },
+ "050|Week 3|3.3 Convergence of K-means algorithm": {
+  "week": "Week 3",
+  "title": "3.3 Convergence of K-means algorithm",
+  "kind": "Video",
+  "id": "69",
+  "status": "saved: lesson + video link",
+  "path": "week_03/lessons"
+ },
+ "051|Week 3|AQ3.3: Activity Questions 3 - Not Graded": {
+  "week": "Week 3",
+  "title": "AQ3.3: Activity Questions 3 - Not Graded",
+  "kind": "Assignment",
+  "id": "70",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_03/worksheets"
+ },
+ "052|Week 3|3.4 Nature of clusters produced by K-means": {
+  "week": "Week 3",
+  "title": "3.4 Nature of clusters produced by K-means",
+  "kind": "Video",
+  "id": "71",
+  "status": "saved: lesson + video link",
+  "path": "week_03/lessons"
+ },
+ "053|Week 3|AQ3.4: Activity Questions 4 - Not Graded": {
+  "week": "Week 3",
+  "title": "AQ3.4: Activity Questions 4 - Not Graded",
+  "kind": "Assignment",
+  "id": "72",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_03/worksheets"
+ },
+ "054|Week 3|3.5 Initialization of centroids, K-means++": {
+  "week": "Week 3",
+  "title": "3.5 Initialization of centroids, K-means++",
+  "kind": "Video",
+  "id": "73",
+  "status": "saved: lesson + video link",
+  "path": "week_03/lessons"
+ },
+ "055|Week 3|AQ3.5: Activity Questions 5 - Not Graded": {
+  "week": "Week 3",
+  "title": "AQ3.5: Activity Questions 5 - Not Graded",
+  "kind": "Assignment",
+  "id": "74",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_03/worksheets"
+ },
+ "056|Week 3|3.6 Choice of K": {
+  "week": "Week 3",
+  "title": "3.6 Choice of K",
+  "kind": "Video",
+  "id": "75",
+  "status": "saved: lesson + video link",
+  "path": "week_03/lessons"
+ },
+ "057|Week 3|AQ3.6: Activity Questions 6 - Not Graded": {
+  "week": "Week 3",
+  "title": "AQ3.6: Activity Questions 6 - Not Graded",
+  "kind": "Assignment",
+  "id": "76",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_03/worksheets"
+ },
+ "058|Week 3|Tutorial Session - Week 3": {
+  "week": "Week 3",
+  "title": "Tutorial Session - Week 3",
+  "kind": "Video",
+  "id": "77",
+  "status": "saved: lesson + video link",
+  "path": "week_03/lessons"
+ },
+ "059|Week 3|Practice assignment 3 - Not Graded": {
+  "week": "Week 3",
+  "title": "Practice assignment 3 - Not Graded",
+  "kind": "Assignment",
+  "id": "78",
+  "status": "saved: 10 questions, no answer key yet",
+  "path": "week_03/worksheets"
+ },
+ "060|Week 3|Week 3 - Graded Assignment 3": {
+  "week": "Week 3",
+  "title": "Week 3 - Graded Assignment 3",
+  "kind": "Assignment",
+  "id": "79",
+  "status": "saved: 10 questions, with answer key",
+  "path": "week_03/worksheets"
+ },
+ "061|Week 3|Week 3 - Programming Assignment 3": {
+  "week": "Week 3",
+  "title": "Week 3 - Programming Assignment 3",
+  "kind": "Assignment",
+  "id": "80",
+  "status": "saved: 6 questions, with answer key",
+  "path": "week_03/worksheets"
+ },
+ "062|Week 4|4.1 Introduction to Estimation": {
+  "week": "Week 4",
+  "title": "4.1 Introduction to Estimation",
+  "kind": "Video",
+  "id": "82",
+  "status": "saved: lesson + video link",
+  "path": "week_04/lessons"
+ },
+ "063|Week 4|AQ4.1: Activity Questions 1 - Not Graded": {
+  "week": "Week 4",
+  "title": "AQ4.1: Activity Questions 1 - Not Graded",
+  "kind": "Assignment",
+  "id": "83",
+  "status": "saved: 8 questions, no answer key yet",
+  "path": "week_04/worksheets"
+ },
+ "064|Week 4|4.2 Maximum Likelihood Estimation": {
+  "week": "Week 4",
+  "title": "4.2 Maximum Likelihood Estimation",
+  "kind": "Video",
+  "id": "84",
+  "status": "saved: lesson + video link",
+  "path": "week_04/lessons"
+ },
+ "065|Week 4|AQ4.2: Activity Questions 2 - Not Graded": {
+  "week": "Week 4",
+  "title": "AQ4.2: Activity Questions 2 - Not Graded",
+  "kind": "Assignment",
+  "id": "85",
+  "status": "saved: 6 questions, no answer key yet",
+  "path": "week_04/worksheets"
+ },
+ "066|Week 4|4.3 Bayesian estimation": {
+  "week": "Week 4",
+  "title": "4.3 Bayesian estimation",
+  "kind": "Video",
+  "id": "86",
+  "status": "saved: lesson + video link",
+  "path": "week_04/lessons"
+ },
+ "067|Week 4|AQ4.3: Activity Questions 3 - Not Graded": {
+  "week": "Week 4",
+  "title": "AQ4.3: Activity Questions 3 - Not Graded",
+  "kind": "Assignment",
+  "id": "87",
+  "status": "saved: 6 questions, no answer key yet",
+  "path": "week_04/worksheets"
+ },
+ "068|Week 4|4.4 Gaussian Mixture Models": {
+  "week": "Week 4",
+  "title": "4.4 Gaussian Mixture Models",
+  "kind": "Video",
+  "id": "88",
+  "status": "saved: lesson + video link",
+  "path": "week_04/lessons"
+ },
+ "069|Week 4|AQ4.4: Activity Questions 4 - Not Graded": {
+  "week": "Week 4",
+  "title": "AQ4.4: Activity Questions 4 - Not Graded",
+  "kind": "Assignment",
+  "id": "89",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_04/worksheets"
+ },
+ "070|Week 4|4.5 Likelihood of GMM": {
+  "week": "Week 4",
+  "title": "4.5 Likelihood of GMM",
+  "kind": "Video",
+  "id": "90",
+  "status": "saved: lesson + video link",
+  "path": "week_04/lessons"
+ },
+ "071|Week 4|AQ4.5: Activity Questions 5 - Not Graded": {
+  "week": "Week 4",
+  "title": "AQ4.5: Activity Questions 5 - Not Graded",
+  "kind": "Assignment",
+  "id": "91",
+  "status": "saved: 3 questions, no answer key yet",
+  "path": "week_04/worksheets"
+ },
+ "072|Week 4|4.6 Convex functions and Jensen's inequality": {
+  "week": "Week 4",
+  "title": "4.6 Convex functions and Jensen's inequality",
+  "kind": "Video",
+  "id": "92",
+  "status": "saved: lesson + video link",
+  "path": "week_04/lessons"
+ },
+ "073|Week 4|AQ4.6: Activity Questions 6 - Not Graded": {
+  "week": "Week 4",
+  "title": "AQ4.6: Activity Questions 6 - Not Graded",
+  "kind": "Assignment",
+  "id": "93",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_04/worksheets"
+ },
+ "074|Week 4|4.7 Estimating the parameters": {
+  "week": "Week 4",
+  "title": "4.7 Estimating the parameters",
+  "kind": "Video",
+  "id": "94",
+  "status": "saved: lesson + video link",
+  "path": "week_04/lessons"
+ },
+ "075|Week 4|AQ4.7: Activity Questions 7 - Not Graded": {
+  "week": "Week 4",
+  "title": "AQ4.7: Activity Questions 7 - Not Graded",
+  "kind": "Assignment",
+  "id": "95",
+  "status": "saved: 6 questions, no answer key yet",
+  "path": "week_04/worksheets"
+ },
+ "076|Week 4|4.8 EM algorithm": {
+  "week": "Week 4",
+  "title": "4.8 EM algorithm",
+  "kind": "Video",
+  "id": "96",
+  "status": "saved: lesson + video link",
+  "path": "week_04/lessons"
+ },
+ "077|Week 4|AQ4.8: Activity Questions 8 - Not Graded": {
+  "week": "Week 4",
+  "title": "AQ4.8: Activity Questions 8 - Not Graded",
+  "kind": "Assignment",
+  "id": "97",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_04/worksheets"
+ },
+ "078|Week 4|Tutorial Session - Week 4": {
+  "week": "Week 4",
+  "title": "Tutorial Session - Week 4",
+  "kind": "Video",
+  "id": "98",
+  "status": "saved: lesson + video link",
+  "path": "week_04/lessons"
+ },
+ "079|Week 4|Practice Assignment 4 - Not Graded": {
+  "week": "Week 4",
+  "title": "Practice Assignment 4 - Not Graded",
+  "kind": "Assignment",
+  "id": "99",
+  "status": "saved: 9 questions, no answer key yet",
+  "path": "week_04/worksheets"
+ },
+ "080|Week 4|Week 4 - Graded Assignment 4": {
+  "week": "Week 4",
+  "title": "Week 4 - Graded Assignment 4",
+  "kind": "Assignment",
+  "id": "100",
+  "status": "saved: 11 questions, with answer key",
+  "path": "week_04/worksheets"
+ },
+ "081|Week 4|Week 4 - Programming assignment 4.1": {
+  "week": "Week 4",
+  "title": "Week 4 - Programming assignment 4.1",
+  "kind": "Assignment",
+  "id": "101",
+  "status": "saved: 10 questions, with answer key",
+  "path": "week_04/worksheets"
+ },
+ "082|Week 4|Week 4 - Programming assignment 4.2": {
+  "week": "Week 4",
+  "title": "Week 4 - Programming assignment 4.2",
+  "kind": "Assignment",
+  "id": "102",
+  "status": "saved: 11 questions, with answer key",
+  "path": "week_04/worksheets"
+ },
+ "083|Week 5|5.1 Supervised Learning": {
+  "week": "Week 5",
+  "title": "5.1 Supervised Learning",
+  "kind": "Video",
+  "id": "104",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "084|Week 5|AQ5.1: Activity Questions 1 - Not Graded": {
+  "week": "Week 5",
+  "title": "AQ5.1: Activity Questions 1 - Not Graded",
+  "kind": "Assignment",
+  "id": "105",
+  "status": "saved: 3 questions, no answer key yet",
+  "path": "week_05/worksheets"
+ },
+ "085|Week 5|5.2 Linear Regression": {
+  "week": "Week 5",
+  "title": "5.2 Linear Regression",
+  "kind": "Video",
+  "id": "106",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "086|Week 5|AQ5.2: Activity Questions 2 - Not Graded": {
+  "week": "Week 5",
+  "title": "AQ5.2: Activity Questions 2 - Not Graded",
+  "kind": "Assignment",
+  "id": "107",
+  "status": "saved: 5 questions, no answer key yet",
+  "path": "week_05/worksheets"
+ },
+ "087|Week 5|5.3 Optimizing the error function": {
+  "week": "Week 5",
+  "title": "5.3 Optimizing the error function",
+  "kind": "Video",
+  "id": "108",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "088|Week 5|AQ5.3: Activity Questions 3 - Not Graded": {
+  "week": "Week 5",
+  "title": "AQ5.3: Activity Questions 3 - Not Graded",
+  "kind": "Assignment",
+  "id": "109",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_05/worksheets"
+ },
+ "089|Week 5|5.4 Geometric interpretation of linear regression": {
+  "week": "Week 5",
+  "title": "5.4 Geometric interpretation of linear regression",
+  "kind": "Video",
+  "id": "110",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "090|Week 5|AQ5.4: Activity Questions 4 - Not Graded": {
+  "week": "Week 5",
+  "title": "AQ5.4: Activity Questions 4 - Not Graded",
+  "kind": "Assignment",
+  "id": "111",
+  "status": "saved: 3 questions, no answer key yet",
+  "path": "week_05/worksheets"
+ },
+ "091|Week 5|5.5 Gradient descent": {
+  "week": "Week 5",
+  "title": "5.5 Gradient descent",
+  "kind": "Video",
+  "id": "112",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "092|Week 5|AQ5.5: Activity Questions 5 - Not Graded": {
+  "week": "Week 5",
+  "title": "AQ5.5: Activity Questions 5 - Not Graded",
+  "kind": "Assignment",
+  "id": "113",
+  "status": "saved: 7 questions, no answer key yet",
+  "path": "week_05/worksheets"
+ },
+ "093|Week 5|5.6 Kernel regression": {
+  "week": "Week 5",
+  "title": "5.6 Kernel regression",
+  "kind": "Video",
+  "id": "114",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "094|Week 5|AQ5.6: Activity Questions 6 - Not Graded": {
+  "week": "Week 5",
+  "title": "AQ5.6: Activity Questions 6 - Not Graded",
+  "kind": "Assignment",
+  "id": "115",
+  "status": "saved: 3 questions, no answer key yet",
+  "path": "week_05/worksheets"
+ },
+ "095|Week 5|5.7 Probabilistic view of linear regression": {
+  "week": "Week 5",
+  "title": "5.7 Probabilistic view of linear regression",
+  "kind": "Video",
+  "id": "116",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "096|Week 5|AQ5.7: Activity Questions 7 - Not Graded": {
+  "week": "Week 5",
+  "title": "AQ5.7: Activity Questions 7 - Not Graded",
+  "kind": "Assignment",
+  "id": "117",
+  "status": "saved: 5 questions, no answer key yet",
+  "path": "week_05/worksheets"
+ },
+ "097|Week 5|Tutorial Session - Week 5": {
+  "week": "Week 5",
+  "title": "Tutorial Session - Week 5",
+  "kind": "Video",
+  "id": "118",
+  "status": "saved: lesson + video link",
+  "path": "week_05/lessons"
+ },
+ "098|Week 5|Practice Assignment 5 - Not Graded": {
+  "week": "Week 5",
+  "title": "Practice Assignment 5 - Not Graded",
+  "kind": "Assignment",
+  "id": "119",
+  "status": "saved: 10 questions, no answer key yet",
+  "path": "week_05/worksheets"
+ },
+ "099|Week 5|Week 5 - Graded Assignment 5": {
+  "week": "Week 5",
+  "title": "Week 5 - Graded Assignment 5",
+  "kind": "Assignment",
+  "id": "120",
+  "status": "saved: 12 questions, with answer key",
+  "path": "week_05/worksheets"
+ },
+ "100|Week 5|Week 5 - Programming Assignment": {
+  "week": "Week 5",
+  "title": "Week 5 - Programming Assignment",
+  "kind": "Assignment",
+  "id": "121",
+  "status": "saved: 19 questions, with answer key",
+  "path": "week_05/worksheets"
+ },
+ "101|Week 6|6.1 Goodness of Maximum Likelihood Estimator for linear regression": {
+  "week": "Week 6",
+  "title": "6.1 Goodness of Maximum Likelihood Estimator for linear regression",
+  "kind": "Video",
+  "id": "123",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "102|Week 6|AQ6.1: Activity Questions 1 - Not Graded": {
+  "week": "Week 6",
+  "title": "AQ6.1: Activity Questions 1 - Not Graded",
+  "kind": "Assignment",
+  "id": "124",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_06/worksheets"
+ },
+ "103|Week 6|6.2 Cross-validation for minimizing MSE": {
+  "week": "Week 6",
+  "title": "6.2 Cross-validation for minimizing MSE",
+  "kind": "Video",
+  "id": "125",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "104|Week 6|AQ6.2: Activity Questions 2 - Not Graded": {
+  "week": "Week 6",
+  "title": "AQ6.2: Activity Questions 2 - Not Graded",
+  "kind": "Assignment",
+  "id": "126",
+  "status": "saved: 5 questions, no answer key yet",
+  "path": "week_06/worksheets"
+ },
+ "105|Week 6|6.3 Bayesian Modeling for linear regression": {
+  "week": "Week 6",
+  "title": "6.3 Bayesian Modeling for linear regression",
+  "kind": "Video",
+  "id": "127",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "106|Week 6|AQ6.3: Activity Questions 3 - Not Graded": {
+  "week": "Week 6",
+  "title": "AQ6.3: Activity Questions 3 - Not Graded",
+  "kind": "Assignment",
+  "id": "128",
+  "status": "saved: 3 questions, no answer key yet",
+  "path": "week_06/worksheets"
+ },
+ "107|Week 6|6.4 Ridge regression": {
+  "week": "Week 6",
+  "title": "6.4 Ridge regression",
+  "kind": "Video",
+  "id": "129",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "108|Week 6|AQ6.4: Activity Questions 4 - Not Graded": {
+  "week": "Week 6",
+  "title": "AQ6.4: Activity Questions 4 - Not Graded",
+  "kind": "Assignment",
+  "id": "130",
+  "status": "saved: 3 questions, no answer key yet",
+  "path": "week_06/worksheets"
+ },
+ "109|Week 6|6.5 Relation between solution of linear regression and ridge regression": {
+  "week": "Week 6",
+  "title": "6.5 Relation between solution of linear regression and ridge regression",
+  "kind": "Video",
+  "id": "131",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "110|Week 6|AQ6.5: Activity Questions 5 - Not Graded": {
+  "week": "Week 6",
+  "title": "AQ6.5: Activity Questions 5 - Not Graded",
+  "kind": "Assignment",
+  "id": "132",
+  "status": "saved: 3 questions, no answer key yet",
+  "path": "week_06/worksheets"
+ },
+ "111|Week 6|6.6 Relation between solution of linear regression and Lasso regression": {
+  "week": "Week 6",
+  "title": "6.6 Relation between solution of linear regression and Lasso regression",
+  "kind": "Video",
+  "id": "133",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "112|Week 6|AQ6.6: Activity Questions 6 - Not Graded": {
+  "week": "Week 6",
+  "title": "AQ6.6: Activity Questions 6 - Not Graded",
+  "kind": "Assignment",
+  "id": "134",
+  "status": "saved: 3 questions, no answer key yet",
+  "path": "week_06/worksheets"
+ },
+ "113|Week 6|6.7 Characteristics of Lasso regression": {
+  "week": "Week 6",
+  "title": "6.7 Characteristics of Lasso regression",
+  "kind": "Video",
+  "id": "135",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "114|Week 6|AQ6.7: Activity Questions 7 - Not Graded": {
+  "week": "Week 6",
+  "title": "AQ6.7: Activity Questions 7 - Not Graded",
+  "kind": "Assignment",
+  "id": "136",
+  "status": "saved: 3 questions, no answer key yet",
+  "path": "week_06/worksheets"
+ },
+ "115|Week 6|Practice Assignment 6 - Not Graded": {
+  "week": "Week 6",
+  "title": "Practice Assignment 6 - Not Graded",
+  "kind": "Assignment",
+  "id": "137",
+  "status": "saved: 9 questions, no answer key yet",
+  "path": "week_06/worksheets"
+ },
+ "116|Week 6|Week 6 - Graded Assignment 6": {
+  "week": "Week 6",
+  "title": "Week 6 - Graded Assignment 6",
+  "kind": "Assignment",
+  "id": "138",
+  "status": "saved: 9 questions, with answer key",
+  "path": "week_06/worksheets"
+ },
+ "117|Week 6|Week 6 - Programming Assignment 6": {
+  "week": "Week 6",
+  "title": "Week 6 - Programming Assignment 6",
+  "kind": "Assignment",
+  "id": "139",
+  "status": "saved: 11 questions, with answer key",
+  "path": "week_06/worksheets"
+ },
+ "118|Week 6|Tutorial Session - Week 6": {
+  "week": "Week 6",
+  "title": "Tutorial Session - Week 6",
+  "kind": "Video",
+  "id": "140",
+  "status": "saved: lesson + video link",
+  "path": "week_06/lessons"
+ },
+ "119|Week 7|L7.1 Introduction to Binary Classification": {
+  "week": "Week 7",
+  "title": "L7.1 Introduction to Binary Classification",
+  "kind": "Video",
+  "id": "142",
+  "status": "saved: lesson + video link",
+  "path": "week_07/lessons"
+ },
+ "120|Week 7|AQ7.1: Activity Questions 1 - Not Graded": {
+  "week": "Week 7",
+  "title": "AQ7.1: Activity Questions 1 - Not Graded",
+  "kind": "Assignment",
+  "id": "143",
+  "status": "saved: 7 questions, no answer key yet",
+  "path": "week_07/worksheets"
+ },
+ "121|Week 7|L7.2 K-Nearest Neighbours": {
+  "week": "Week 7",
+  "title": "L7.2 K-Nearest Neighbours",
+  "kind": "Video",
+  "id": "144",
+  "status": "saved: lesson + video link",
+  "path": "week_07/lessons"
+ },
+ "122|Week 7|AQ7.2: Activity Questions 2 - Not Graded": {
+  "week": "Week 7",
+  "title": "AQ7.2: Activity Questions 2 - Not Graded",
+  "kind": "Assignment",
+  "id": "145",
+  "status": "saved: 5 questions, no answer key yet",
+  "path": "week_07/worksheets"
+ },
+ "123|Week 7|L7.3 Introduction to Decision Trees": {
+  "week": "Week 7",
+  "title": "L7.3 Introduction to Decision Trees",
+  "kind": "Video",
+  "id": "146",
+  "status": "saved: lesson + video link",
+  "path": "week_07/lessons"
+ },
+ "124|Week 7|AQ7.3: Activity Questions 3 - Not Graded": {
+  "week": "Week 7",
+  "title": "AQ7.3: Activity Questions 3 - Not Graded",
+  "kind": "Assignment",
+  "id": "147",
+  "status": "saved: 10 questions, no answer key yet",
+  "path": "week_07/worksheets"
+ },
+ "125|Week 7|L7.4 Decision Tree Algorithm": {
+  "week": "Week 7",
+  "title": "L7.4 Decision Tree Algorithm",
+  "kind": "Video",
+  "id": "148",
+  "status": "saved: lesson + video link",
+  "path": "week_07/lessons"
+ },
+ "126|Week 7|AQ7.4: Activity Questions 4 - Not Graded": {
+  "week": "Week 7",
+  "title": "AQ7.4: Activity Questions 4 - Not Graded",
+  "kind": "Assignment",
+  "id": "149",
+  "status": "saved: 5 questions, no answer key yet",
+  "path": "week_07/worksheets"
+ },
+ "127|Week 7|L7.5 Generative and Discriminative Models": {
+  "week": "Week 7",
+  "title": "L7.5 Generative and Discriminative Models",
+  "kind": "Video",
+  "id": "150",
+  "status": "saved: lesson + video link",
+  "path": "week_07/lessons"
+ },
+ "128|Week 7|AQ7.5: Activity Questions 5 - Not Graded": {
+  "week": "Week 7",
+  "title": "AQ7.5: Activity Questions 5 - Not Graded",
+  "kind": "Assignment",
+  "id": "151",
+  "status": "saved: 2 questions, no answer key yet",
+  "path": "week_07/worksheets"
+ },
+ "129|Week 7|Practice Assignment 7 - Not Graded": {
+  "week": "Week 7",
+  "title": "Practice Assignment 7 - Not Graded",
+  "kind": "Assignment",
+  "id": "152",
+  "status": "saved: 12 questions, no answer key yet",
+  "path": "week_07/worksheets"
+ },
+ "130|Week 7|Week 7 - Graded Assignment 7": {
+  "week": "Week 7",
+  "title": "Week 7 - Graded Assignment 7",
+  "kind": "Assignment",
+  "id": "153",
+  "status": "saved: 11 questions, with answer key",
+  "path": "week_07/worksheets"
+ },
+ "131|Week 7|Week 7 - Programming Assignment 1": {
+  "week": "Week 7",
+  "title": "Week 7 - Programming Assignment 1",
+  "kind": "Assignment",
+  "id": "154",
+  "status": "saved: 13 questions, with answer key",
+  "path": "week_07/worksheets"
+ },
+ "132|Week 7|Tutorial Session - Week 7": {
+  "week": "Week 7",
+  "title": "Tutorial Session - Week 7",
+  "kind": "Lesson",
+  "id": "155",
+  "status": "saved: lesson",
+  "path": "week_07/lessons"
+ },
+ "133|Week 8|L8.1 Generative model-based algorithm": {
+  "week": "Week 8",
+  "title": "L8.1 Generative model-based algorithm",
+  "kind": "Video",
+  "id": "157",
+  "status": "saved: lesson + video link",
+  "path": "week_08/lessons"
+ },
+ "134|Week 8|AQ8.1: Activity Questions 1 - Not Graded": {
+  "week": "Week 8",
+  "title": "AQ8.1: Activity Questions 1 - Not Graded",
+  "kind": "Assignment",
+  "id": "158",
+  "status": "saved: 5 questions, no answer key yet",
+  "path": "week_08/worksheets"
+ },
+ "135|Week 8|L8.2 Alternate generative model-based algorithm": {
+  "week": "Week 8",
+  "title": "L8.2 Alternate generative model-based algorithm",
+  "kind": "Video",
+  "id": "159",
+  "status": "saved: lesson + video link",
+  "path": "week_08/lessons"
+ },
+ "136|Week 8|AQ8.2: Activity Questions 2 - Not Graded": {
+  "week": "Week 8",
+  "title": "AQ8.2: Activity Questions 2 - Not Graded",
+  "kind": "Assignment",
+  "id": "160",
+  "status": "saved: 3 questions, no answer key yet",
+  "path": "week_08/worksheets"
+ },
+ "137|Week 8|L8.3 Naive Bayes algorithm": {
+  "week": "Week 8",
+  "title": "L8.3 Naive Bayes algorithm",
+  "kind": "Video",
+  "id": "161",
+  "status": "saved: lesson + video link",
+  "path": "week_08/lessons"
+ },
+ "138|Week 8|AQ8.3: Activity Questions 3 - Not Graded": {
+  "week": "Week 8",
+  "title": "AQ8.3: Activity Questions 3 - Not Graded",
+  "kind": "Assignment",
+  "id": "162",
+  "status": "saved: 6 questions, no answer key yet",
+  "path": "week_08/worksheets"
+ },
+ "139|Week 8|L8.4 Pitfalls of naive Bayes algorithm": {
+  "week": "Week 8",
+  "title": "L8.4 Pitfalls of naive Bayes algorithm",
+  "kind": "Video",
+  "id": "163",
+  "status": "saved: lesson + video link",
+  "path": "week_08/lessons"
+ },
+ "140|Week 8|AQ8.4: Activity Questions 4- Not Graded": {
+  "week": "Week 8",
+  "title": "AQ8.4: Activity Questions 4- Not Graded",
+  "kind": "Assignment",
+  "id": "164",
+  "status": "saved: 5 questions, no answer key yet",
+  "path": "week_08/worksheets"
+ },
+ "141|Week 8|L8.5 Decision function of naive Bayes": {
+  "week": "Week 8",
+  "title": "L8.5 Decision function of naive Bayes",
+  "kind": "Video",
+  "id": "165",
+  "status": "saved: lesson + video link",
+  "path": "week_08/lessons"
+ },
+ "142|Week 8|AQ8.5: Activity Questions 5- Not Graded": {
+  "week": "Week 8",
+  "title": "AQ8.5: Activity Questions 5- Not Graded",
+  "kind": "Assignment",
+  "id": "166",
+  "status": "saved: 3 questions, no answer key yet",
+  "path": "week_08/worksheets"
+ },
+ "143|Week 8|L8.6 Gaussian naive Bayes": {
+  "week": "Week 8",
+  "title": "L8.6 Gaussian naive Bayes",
+  "kind": "Video",
+  "id": "167",
+  "status": "saved: lesson + video link",
+  "path": "week_08/lessons"
+ },
+ "144|Week 8|AQ8.6: Activity Questions 6- Not Graded": {
+  "week": "Week 8",
+  "title": "AQ8.6: Activity Questions 6- Not Graded",
+  "kind": "Assignment",
+  "id": "168",
+  "status": "saved: 6 questions, no answer key yet",
+  "path": "week_08/worksheets"
+ },
+ "145|Week 8|Practice Assignment 8 - Not Graded": {
+  "week": "Week 8",
+  "title": "Practice Assignment 8 - Not Graded",
+  "kind": "Assignment",
+  "id": "169",
+  "status": "saved: 10 questions, no answer key yet",
+  "path": "week_08/worksheets"
+ },
+ "146|Week 8|Week 8 - Graded Assignment 8": {
+  "week": "Week 8",
+  "title": "Week 8 - Graded Assignment 8",
+  "kind": "Assignment",
+  "id": "170",
+  "status": "saved: 9 questions, with answer key",
+  "path": "week_08/worksheets"
+ },
+ "147|Week 8|Week 8 - Programming Assignment 1": {
+  "week": "Week 8",
+  "title": "Week 8 - Programming Assignment 1",
+  "kind": "Assignment",
+  "id": "171",
+  "status": "saved: 13 questions, with answer key",
+  "path": "week_08/worksheets"
+ },
+ "148|Week 8|Tutorial Session - Week 8": {
+  "week": "Week 8",
+  "title": "Tutorial Session - Week 8",
+  "kind": "Lesson",
+  "id": "172",
+  "status": "saved: lesson",
+  "path": "week_08/lessons"
+ },
+ "149|Week 9|L9.1 Perceptron Learning Algorithm": {
+  "week": "Week 9",
+  "title": "L9.1 Perceptron Learning Algorithm",
+  "kind": "Video",
+  "id": "174",
+  "status": "saved: lesson + video link",
+  "path": "week_09/lessons"
+ },
+ "150|Week 9|AQ9.1: Activity Questions 1 - Not Graded": {
+  "week": "Week 9",
+  "title": "AQ9.1: Activity Questions 1 - Not Graded",
+  "kind": "Assignment",
+  "id": "175",
+  "status": "saved: 5 questions, no answer key yet",
+  "path": "week_09/worksheets"
+ },
+ "151|Week 9|L9.2 Understanding Perceptron Update Rule": {
+  "week": "Week 9",
+  "title": "L9.2 Understanding Perceptron Update Rule",
+  "kind": "Video",
+  "id": "176",
+  "status": "saved: lesson + video link",
+  "path": "week_09/lessons"
+ },
+ "152|Week 9|AQ9.2: Activity Questions 2 - Not Graded": {
+  "week": "Week 9",
+  "title": "AQ9.2: Activity Questions 2 - Not Graded",
+  "kind": "Assignment",
+  "id": "177",
+  "status": "saved: 5 questions, no answer key yet",
+  "path": "week_09/worksheets"
+ },
+ "153|Week 9|L9.3 Proof of convergence of Perceptron Algorithm": {
+  "week": "Week 9",
+  "title": "L9.3 Proof of convergence of Perceptron Algorithm",
+  "kind": "Video",
+  "id": "178",
+  "status": "saved: lesson + video link",
+  "path": "week_09/lessons"
+ },
+ "154|Week 9|AQ9.3: Activity Questions 3 - Not Graded": {
+  "week": "Week 9",
+  "title": "AQ9.3: Activity Questions 3 - Not Graded",
+  "kind": "Assignment",
+  "id": "179",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_09/worksheets"
+ },
+ "155|Week 9|L9.4 Sigmoid function for modeling class probabilities": {
+  "week": "Week 9",
+  "title": "L9.4 Sigmoid function for modeling class probabilities",
+  "kind": "Video",
+  "id": "180",
+  "status": "saved: lesson + video link",
+  "path": "week_09/lessons"
+ },
+ "156|Week 9|AQ9.4: Activity Questions 4 - Not Graded": {
+  "week": "Week 9",
+  "title": "AQ9.4: Activity Questions 4 - Not Graded",
+  "kind": "Assignment",
+  "id": "181",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_09/worksheets"
+ },
+ "157|Week 9|L9.5 Logistic Regression": {
+  "week": "Week 9",
+  "title": "L9.5 Logistic Regression",
+  "kind": "Video",
+  "id": "182",
+  "status": "saved: lesson + video link",
+  "path": "week_09/lessons"
+ },
+ "158|Week 9|AQ9.5: Activity Questions 5 - Not Graded": {
+  "week": "Week 9",
+  "title": "AQ9.5: Activity Questions 5 - Not Graded",
+  "kind": "Assignment",
+  "id": "183",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_09/worksheets"
+ },
+ "159|Week 9|Practice Assignment 9 - Not Graded": {
+  "week": "Week 9",
+  "title": "Practice Assignment 9 - Not Graded",
+  "kind": "Assignment",
+  "id": "184",
+  "status": "saved: 9 questions, no answer key yet",
+  "path": "week_09/worksheets"
+ },
+ "160|Week 9|Week 9 - Graded Assignment 9": {
+  "week": "Week 9",
+  "title": "Week 9 - Graded Assignment 9",
+  "kind": "Assignment",
+  "id": "185",
+  "status": "skipped: graded and still open (deadline Dec 06, 2026 11:59 PM IST)",
+  "path": "week_09/worksheets"
+ },
+ "161|Week 9|Week 9 - Programming Assignment-1": {
+  "week": "Week 9",
+  "title": "Week 9 - Programming Assignment-1",
+  "kind": "Assignment",
+  "id": "186",
+  "status": "skipped: graded and still open (deadline Dec 06, 2026 11:59 PM IST)",
+  "path": "week_09/worksheets"
+ },
+ "162|Week 9|Tutorial Session - Week 9": {
+  "week": "Week 9",
+  "title": "Tutorial Session - Week 9",
+  "kind": "Lesson",
+  "id": "187",
+  "status": "saved: lesson",
+  "path": "week_09/lessons"
+ },
+ "163|Week 10|L10.1 Perceptrons and Margin": {
+  "week": "Week 10",
+  "title": "L10.1 Perceptrons and Margin",
+  "kind": "Video",
+  "id": "189",
+  "status": "saved: lesson + video link",
+  "path": "week_10/lessons"
+ },
+ "164|Week 10|AQ10.1: Activity Questions 1 - Not Graded": {
+  "week": "Week 10",
+  "title": "AQ10.1: Activity Questions 1 - Not Graded",
+  "kind": "Assignment",
+  "id": "190",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_10/worksheets"
+ },
+ "165|Week 10|L10.2 Maximum margin: Formulation": {
+  "week": "Week 10",
+  "title": "L10.2 Maximum margin: Formulation",
+  "kind": "Video",
+  "id": "191",
+  "status": "saved: lesson + video link",
+  "path": "week_10/lessons"
+ },
+ "166|Week 10|AQ10.2: Activity Questions 2 - Not Graded": {
+  "week": "Week 10",
+  "title": "AQ10.2: Activity Questions 2 - Not Graded",
+  "kind": "Assignment",
+  "id": "192",
+  "status": "saved: 6 questions, no answer key yet",
+  "path": "week_10/worksheets"
+ },
+ "167|Week 10|L10.3 Constrained Optimization": {
+  "week": "Week 10",
+  "title": "L10.3 Constrained Optimization",
+  "kind": "Video",
+  "id": "193",
+  "status": "saved: lesson + video link",
+  "path": "week_10/lessons"
+ },
+ "168|Week 10|AQ10.3: Activity Questions 3 - Not Graded": {
+  "week": "Week 10",
+  "title": "AQ10.3: Activity Questions 3 - Not Graded",
+  "kind": "Assignment",
+  "id": "194",
+  "status": "saved: 8 questions, no answer key yet",
+  "path": "week_10/worksheets"
+ },
+ "169|Week 10|L10.4 Formulating the Dual Problem": {
+  "week": "Week 10",
+  "title": "L10.4 Formulating the Dual Problem",
+  "kind": "Video",
+  "id": "195",
+  "status": "saved: lesson + video link",
+  "path": "week_10/lessons"
+ },
+ "170|Week 10|AQ10.4: Activity Questions 4 - Not Graded": {
+  "week": "Week 10",
+  "title": "AQ10.4: Activity Questions 4 - Not Graded",
+  "kind": "Assignment",
+  "id": "196",
+  "status": "saved: 9 questions, no answer key yet",
+  "path": "week_10/worksheets"
+ },
+ "171|Week 10|L10.5 Support Vector Machine": {
+  "week": "Week 10",
+  "title": "L10.5 Support Vector Machine",
+  "kind": "Video",
+  "id": "197",
+  "status": "saved: lesson + video link",
+  "path": "week_10/lessons"
+ },
+ "172|Week 10|AQ10.5: Activity Questions 5 - Not Graded": {
+  "week": "Week 10",
+  "title": "AQ10.5: Activity Questions 5 - Not Graded",
+  "kind": "Assignment",
+  "id": "198",
+  "status": "saved: 10 questions, no answer key yet",
+  "path": "week_10/worksheets"
+ },
+ "173|Week 10|L10.6 Soft Margin SVM": {
+  "week": "Week 10",
+  "title": "L10.6 Soft Margin SVM",
+  "kind": "Video",
+  "id": "199",
+  "status": "saved: lesson + video link",
+  "path": "week_10/lessons"
+ },
+ "174|Week 10|AQ10.6: Activity Questions 6 - Not Graded": {
+  "week": "Week 10",
+  "title": "AQ10.6: Activity Questions 6 - Not Graded",
+  "kind": "Assignment",
+  "id": "200",
+  "status": "saved: 4 questions, no answer key yet",
+  "path": "week_10/worksheets"
+ },
+ "175|Week 10|Practice Assignment 10 - Not Graded": {
+  "week": "Week 10",
+  "title": "Practice Assignment 10 - Not Graded",
+  "kind": "Assignment",
+  "id": "201",
+  "status": "saved: 12 questions, no answer key yet",
+  "path": "week_10/worksheets"
+ },
+ "176|Week 10|Week 10 - Graded Assignment 10": {
+  "week": "Week 10",
+  "title": "Week 10 - Graded Assignment 10",
+  "kind": "Assignment",
+  "id": "202",
+  "status": "skipped: graded and still open (deadline Dec 13, 2026 11:59 PM IST)",
+  "path": "week_10/worksheets"
+ },
+ "177|Week 10|Programming Assignment on SVMs": {
+  "week": "Week 10",
+  "title": "Programming Assignment on SVMs",
+  "kind": "Assignment",
+  "id": "203",
+  "status": "skipped: graded and still open (deadline Dec 13, 2026 11:59 PM IST)",
+  "path": "week_10/worksheets"
+ },
+ "178|Week 10|Tutorial Session - Week 10": {
+  "week": "Week 10",
+  "title": "Tutorial Session - Week 10",
+  "kind": "Lesson",
+  "id": "204",
+  "status": "saved: lesson",
+  "path": "week_10/lessons"
+ },
+ "179|Supplementary Contents|Lecture Transcripts": {
+  "week": "Supplementary Contents",
+  "title": "Lecture Transcripts",
+  "kind": "Lesson",
+  "id": "238",
+  "status": "saved: lesson",
+  "path": "general/Supplementary_Contents/lessons"
+ },
+ "180|Supplementary Contents|Lecture Slides": {
+  "week": "Supplementary Contents",
+  "title": "Lecture Slides",
+  "kind": "Lesson",
+  "id": "239",
+  "status": "saved: lesson",
+  "path": "general/Supplementary_Contents/lessons"
+ },
+ "181|Supplementary Contents|Solve With Us - Sept 2026": {
+  "week": "Supplementary Contents",
+  "title": "Solve With Us - Sept 2026",
+  "kind": "Lesson",
+  "id": "287",
+  "status": "saved: lesson",
+  "path": "general/Supplementary_Contents/lessons"
+ },
+ "182|Supplementary Contents|Graded Assignment Solutions - Sept 2026": {
+  "week": "Supplementary Contents",
+  "title": "Graded Assignment Solutions - Sept 2026",
+  "kind": "Lesson",
+  "id": "288",
+  "status": "saved: lesson + transcript",
+  "path": "general/Supplementary_Contents/lessons"
+ },
+ "183|Supplementary Contents|Revision Session Notes": {
+  "week": "Supplementary Contents",
+  "title": "Revision Session Notes",
+  "kind": "Lesson",
+  "id": "289",
+  "status": "saved: lesson",
+  "path": "general/Supplementary_Contents/lessons"
+ },
+ "184|Answer Key for Exams|Quiz 1 - Question Paper and Answer key": {
+  "week": "Answer Key for Exams",
+  "title": "Quiz 1 - Question Paper and Answer key",
+  "kind": "Lesson",
+  "id": "268",
+  "status": "saved: lesson",
+  "path": "general/Answer_Key_for_Exams/lessons"
+ },
+ "185|Answer Key for Exams|Feedback for Quiz 1": {
+  "week": "Answer Key for Exams",
+  "title": "Feedback for Quiz 1",
+  "kind": "Lesson",
+  "id": "269",
+  "status": "saved: lesson",
+  "path": "general/Answer_Key_for_Exams/lessons"
+ },
+ "186|Mock Exams|Quiz 1 | Mock": {
+  "week": "Mock Exams",
+  "title": "Quiz 1 | Mock",
+  "kind": "Assignment",
+  "id": "277",
+  "status": "saved: 21 questions, with answer key",
+  "path": "general/Mock_Exams/worksheets"
+ },
+ "187|Mock Exams|Practice Mock for Quiz1": {
+  "week": "Mock Exams",
+  "title": "Practice Mock for Quiz1",
+  "kind": "Assignment",
+  "id": "278",
+  "status": "saved: 12 questions, with answer key",
+  "path": "general/Mock_Exams/worksheets"
+ },
+ "188|Mock Exams|Quiz-2 | Mock": {
+  "week": "Mock Exams",
+  "title": "Quiz-2 | Mock",
+  "kind": "Assignment",
+  "id": "279",
+  "status": "saved: 16 questions, with answer key",
+  "path": "general/Mock_Exams/worksheets"
+ }
+}
