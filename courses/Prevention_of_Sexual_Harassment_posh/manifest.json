@@ -1,0 +1,26 @@
+{
+ "001|Introduction|POSH - Becoming Gender Sensitive": {
+  "week": "Introduction",
+  "title": "POSH - Becoming Gender Sensitive",
+  "kind": "Video",
+  "id": "14",
+  "status": "saved: lesson + video link",
+  "path": "general/Introduction/lessons"
+ },
+ "002|Introduction|Introduction Assessment": {
+  "week": "Introduction",
+  "title": "Introduction Assessment",
+  "kind": "Assignment",
+  "id": "16",
+  "status": "saved: 12 questions, with answer key",
+  "path": "general/Introduction/worksheets"
+ },
+ "003|Introduction|Case Study Assessment": {
+  "week": "Introduction",
+  "title": "Case Study Assessment",
+  "kind": "Assignment",
+  "id": "15",
+  "status": "saved: 10 questions, with answer key",
+  "path": "general/Introduction/worksheets"
+ }
+}
